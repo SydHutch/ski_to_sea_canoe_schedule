@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///Users/sydhutchinson/Downloads/ski_to_sea_canoe_schedule.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ski to Sea 2026 — Canoe Schedule</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f4f4f0;
+    color: #1a1a1a;
+    padding: 1.5rem 1rem 3rem;
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .title { font-size: 1.6rem; font-weight: 700; color: #1a3f7a; margin-bottom: 4px; }
+  .subtitle { font-size: 0.875rem; color: #666; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 2px solid #2e5fa3; }
+
+  .day-label {
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: #fff;
+    background: #2e5fa3; padding: 7px 14px;
+    border-radius: 6px; margin: 1.5rem 0 0.75rem;
+  }
+
+  .goal-banner {
+    background: #fdecea; border: 1px solid #f09595; border-radius: 6px;
+    padding: 8px 14px; font-size: 0.8rem; color: #a32d2d;
+    font-weight: 500; margin: 0 0 0.75rem;
+  }
+
+  .note-banner {
+    background: #fef3dc; border: 1px solid #fac775; border-radius: 6px;
+    padding: 8px 14px; font-size: 0.8rem; color: #854f0b;
+    margin: 0 0 0.75rem;
+  }
+
+  .event-row {
+    display: flex; gap: 12px; align-items: flex-start; margin-bottom: 6px;
+  }
+
+  .time-col {
+    min-width: 60px; max-width: 60px; text-align: right;
+    font-size: 0.72rem; color: #666; padding-top: 12px; line-height: 1.3;
+    flex-shrink: 0;
+  }
+
+  .line-col {
+    display: flex; flex-direction: column; align-items: center;
+    flex-shrink: 0; width: 14px;
+  }
+
+  .dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    flex-shrink: 0; margin-top: 12px;
+  }
+
+  .connector { width: 2px; background: #ddd; flex: 1; min-height: 16px; }
+
+  .card {
+    background: #fff; border: 1px solid #e5e5e5;
+    border-radius: 10px; padding: 10px 14px; flex: 1; margin-bottom: 2px;
+    border-left-width: 4px;
+  }
+
+  .card-title { font-size: 0.875rem; font-weight: 600; color: #1a1a1a; margin-bottom: 3px; }
+  .card-detail { font-size: 0.78rem; color: #555; line-height: 1.5; }
+  .card-detail li { margin-left: 1rem; margin-top: 2px; }
+  .card-address { font-size: 0.75rem; color: #777; margin-top: 5px; font-style: italic; }
+
+  .badge {
+    display: inline-block; font-size: 0.65rem; font-weight: 600;
+    padding: 2px 7px; border-radius: 4px; margin-left: 6px;
+    vertical-align: middle; letter-spacing: 0.02em;
+  }
+
+  /* Colors */
+  .c-blue  { border-left-color: #378add; } .dot-blue  { background: #378add; }
+  .c-amber { border-left-color: #ba7517; } .dot-amber { background: #ba7517; }
+  .c-red   { border-left-color: #e24b4a; } .dot-red   { background: #e24b4a; }
+  .c-teal  { border-left-color: #1d9e75; } .dot-teal  { background: #1d9e75; }
+  .c-purple{ border-left-color: #7f77dd; } .dot-purple{ background: #7f77dd; }
+  .c-green { border-left-color: #639922; } .dot-green { background: #639922; }
+  .c-pink  { border-left-color: #d4537e; } .dot-pink  { background: #d4537e; }
+  .c-gray  { border-left-color: #888780; } .dot-gray  { background: #888780; }
+
+  .b-blue   { background: #e6f1fb; color: #0c447c; }
+  .b-red    { background: #fcebeb; color: #a32d2d; }
+  .b-amber  { background: #faeeda; color: #854f0b; }
+  .b-teal   { background: #e1f5ee; color: #0f6e56; }
+  .b-purple { background: #eeedfe; color: #3c3489; }
+  .b-green  { background: #eaf3de; color: #3b6d11; }
+  .b-goal   { background: #e24b4a; color: #fff; }
+
+  .contacts {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    margin-top: 1.5rem;
+  }
+  .contact-card {
+    background: #fff; border: 1px solid #e5e5e5; border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .contact-card h3 { font-size: 0.85rem; font-weight: 600; color: #1a3f7a; margin-bottom: 6px; }
+  .contact-card p { font-size: 0.78rem; color: #444; line-height: 1.7; }
+  .contact-card a { color: #1a3f7a; text-decoration: none; }
+
+  .reminder {
+    background: #fcebeb; border: 1px solid #f09595; border-radius: 6px;
+    padding: 10px 14px; margin-top: 12px;
+    font-size: 0.8rem; color: #a32d2d; font-weight: 500;
+  }
+
+  .section-rule { border: none; border-top: 1px solid #ddd; margin: 1.5rem 0 0; }
+
+  @media (max-width: 480px) {
+    body { padding: 1rem 0.75rem 3rem; }
+    .title { font-size: 1.3rem; }
+    .contacts { grid-template-columns: 1fr; }
+    .time-col { min-width: 48px; max-width: 48px; font-size: 0.68rem; }
+  }
+</style>
+</head>
+<body>
+
+<p class="title">🛶 Ski to Sea 2026 — Canoe Leg</p>
+<p class="subtitle">Race Weekend Schedule &nbsp;|&nbsp; Bloedel Boat Rentals</p>
+
+<!-- ===== SATURDAY ===== -->
+<div class="day-label">Saturday, May 23 — Race Eve</div>
+
+<div class="event-row">
+  <div class="time-col">10:30am</div>
+  <div class="line-col"><div class="dot dot-gray"></div><div class="connector"></div></div>
+  <div class="card c-gray">
+    <p class="card-title">Depart Seattle</p>
+    <ul class="card-detail"><li>Head north on I-5 N to Bellingham</li><li>~1.5 hr drive</li></ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">11am–4pm</div>
+  <div class="line-col"><div class="dot dot-purple"></div><div class="connector"></div></div>
+  <div class="card c-purple">
+    <p class="card-title">Packet pickup <span class="badge b-purple">first stop</span></p>
+    <ul class="card-detail">
+      <li>One person can pick up for the whole team — bring team name &amp; number</li>
+      <li>Includes timing chip, racing bibs &amp; T-shirts</li>
+      <li>Closes 4 pm — go early!</li>
+    </ul>
+    <p class="card-address">Bellingham Ferry Terminal · 355 Harris Ave, Bellingham, WA</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col"></div>
+  <div class="line-col"><div class="dot dot-amber"></div><div class="connector"></div></div>
+  <div class="card c-amber">
+    <p class="card-title">Distribute bibs to team <span class="badge b-amber">action</span></p>
+    <ul class="card-detail">
+      <li>Captain hands out bibs, T-shirts &amp; timing chip</li>
+      <li>Get canoe bib to paddlers — must be taped to vessel before inspection</li>
+      <li>No extra bibs at exchange areas</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">2–4pm</div>
+  <div class="line-col"><div class="dot dot-blue"></div><div class="connector"></div></div>
+  <div class="card c-blue">
+    <p class="card-title">Meet Bloedel — canoe pickup <span class="badge b-blue">canoe</span></p>
+    <ul class="card-detail">
+      <li>Collect canoe, 2 paddles &amp; 2 lifejackets (with whistles)</li>
+      <li>Credit card deposit taken here</li>
+      <li>~40 min drive from Bellingham Ferry Terminal — plan accordingly</li>
+    </ul>
+    <p class="card-address">Riverside Park · 401 Park Dr, Everson, WA 98247</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">2–4pm</div>
+  <div class="line-col"><div class="dot dot-amber"></div><div class="connector"></div></div>
+  <div class="card c-amber">
+    <p class="card-title">Affix team bib to canoe <span class="badge b-amber">required</span></p>
+    <ul class="card-detail">
+      <li>Tape bib to front left of vessel</li>
+      <li>Duct tape available at park</li>
+      <li>Canoe will not pass inspection without bib</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">11am–6pm</div>
+  <div class="line-col"><div class="dot dot-red"></div><div class="connector"></div></div>
+  <div class="card c-red">
+    <p class="card-title">Canoe inspection <span class="badge b-red">mandatory</span></p>
+    <ul class="card-detail">
+      <li>Complete Saturday to avoid Sunday morning rush</li>
+      <li>No exceptions — uninspected canoes disqualified</li>
+      <li>Leave canoe with Boy Scouts overnight after inspection (donation $5–$10 suggested)</li>
+    </ul>
+    <p class="card-address">Riverside Park · 401 Park Dr, Everson, WA 98247</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">4:00pm</div>
+  <div class="line-col"><div class="dot dot-green"></div><div class="connector"></div></div>
+  <div class="card c-green">
+    <p class="card-title">Hotel check-in</p>
+    <ul class="card-detail"><li>Rooms available from 4:00 pm</li></ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">6:00pm</div>
+  <div class="line-col"><div class="dot dot-pink"></div><div class="connector" style="min-height:8px"></div></div>
+  <div class="card c-pink">
+    <p class="card-title">Dinner — D'Anna's Cafe Italiano</p>
+    <ul class="card-detail">
+      <li>Italian · (360) 714-0188</li>
+      <li>Get to bed early — 5:15am wake-up tomorrow!</li>
+    </ul>
+    <p class="card-address">1319 N State St, Bellingham, WA 98225</p>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- ===== SUNDAY ===== -->
+<div class="day-label">Sunday, May 25 — Race Day</div>
+<div class="goal-banner">🏉 Goal: canoe finishes &amp; cyclocross starts no later than 4:30 pm · Target canoe start ~1:35 pm (avg 2h 55min paddle)</div>
+
+<div class="event-row">
+  <div class="time-col">5:15am</div>
+  <div class="line-col"><div class="dot dot-gray"></div><div class="connector"></div></div>
+  <div class="card c-gray">
+    <p class="card-title">Wake up</p>
+    <ul class="card-detail">
+      <li>Get breakfast &amp; gear ready</li>
+      <li>Race officially starts at 7:30 am sharp at the mountain</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">7:45am</div>
+  <div class="line-col"><div class="dot dot-blue"></div><div class="connector"></div></div>
+  <div class="card c-blue">
+    <p class="card-title">Depart Bellingham for Riverside Park <span class="badge b-blue">canoe</span></p>
+    <ul class="card-detail">
+      <li>Official suggested departure time for canoeists</li>
+      <li>~40 min drive to Everson</li>
+    </ul>
+    <p class="card-address">Heading to: Riverside Park · 401 Park Dr, Everson, WA 98247</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">~8:30am</div>
+  <div class="line-col"><div class="dot dot-gray"></div><div class="connector"></div></div>
+  <div class="card c-gray">
+    <p class="card-title">Arrive Riverside Park</p>
+    <ul class="card-detail">
+      <li>Vehicle access for canoe unloading limited to designated pre-race hours only</li>
+      <li>Racer parking in field on 3rd Street off Park Drive</li>
+      <li>Spectators NOT permitted at Riverside Park in 2026 (flood-related)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">7–9:15am</div>
+  <div class="line-col"><div class="dot dot-red"></div><div class="connector"></div></div>
+  <div class="card c-red">
+    <p class="card-title">Canoe inspection (if not done Saturday) <span class="badge b-red">deadline</span></p>
+    <ul class="card-detail">
+      <li>Must pass gate before 9:15 am — 20-min penalty if late</li>
+      <li>No inspections once pre-race meeting starts</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">9:15am</div>
+  <div class="line-col"><div class="dot dot-red"></div><div class="connector"></div></div>
+  <div class="card c-red">
+    <p class="card-title">Mandatory pre-race safety meeting <span class="badge b-red">mandatory</span></p>
+    <ul class="card-detail">
+      <li>All canoe racers must attend — no exceptions</li>
+      <li>Latest course safety info</li>
+      <li>Road around park closes 10:00 am–3:00 pm for the exchange</li>
+    </ul>
+    <p class="card-address">Riverside Park · 401 Park Dr, Everson, WA 98247</p>
+  </div>
+</div>
+
+<div class="note-banner">⌛ Race starts 7:30 am at the mountain · Canoe leg begins when road biker arrives — first arrivals ~12:15 pm, average ~1:00–1:30 pm</div>
+
+<div class="event-row">
+  <div class="time-col">~1:00–1:35pm</div>
+  <div class="line-col"><div class="dot dot-blue"></div><div class="connector"></div></div>
+  <div class="card c-blue">
+    <p class="card-title">Receive timing chip — canoe leg begins! <span class="badge b-blue">canoe start</span></p>
+    <ul class="card-detail">
+      <li>Chip passed from road biker on Park Drive</li>
+      <li>Wear chip on wrist — not loose in canoe</li>
+      <li>Swipe at red timing tent (white side panel)</li>
+      <li>Be in position early before your teammate arrives</li>
+    </ul>
+    <p class="card-address">Riverside Park · 401 Park Dr, Everson, WA 98247</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">~1:35–4:30pm</div>
+  <div class="line-col"><div class="dot dot-teal"></div><div class="connector"></div></div>
+  <div class="card c-teal">
+    <p class="card-title">Paddle ~18.5 miles to Ferndale <span class="badge b-teal">~2h 55m avg</span></p>
+    <ul class="card-detail">
+      <li>Class 1 river — watch for log jams &amp; submerged logs</li>
+      <li>Life jackets fastened at all times (disqualified if unzipped)</li>
+      <li>No earbuds · Carry cell phone in waterproof attached bag</li>
+      <li>Range: 1h 55m–3h 45m</li>
+    </ul>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">by 4:30pm</div>
+  <div class="line-col"><div class="dot dot-red"></div><div class="connector"></div></div>
+  <div class="card c-red">
+    <p class="card-title">Canoe finish &amp; chip to cyclocross biker <span class="badge b-goal">goal deadline</span></p>
+    <ul class="card-detail">
+      <li>Beach between the two buoys</li>
+      <li>Both paddlers carry canoe, paddles &amp; lifejackets ~30–40 yards to finish line</li>
+      <li>Swipe chip at timing tent · Pass chip to cyclocross biker</li>
+    </ul>
+    <p class="card-address">Hovander Homestead Park · south side of Ferndale, WA</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">after finish</div>
+  <div class="line-col"><div class="dot dot-amber"></div><div class="connector"></div></div>
+  <div class="card c-amber">
+    <p class="card-title">Return canoe to Bloedel <span class="badge b-amber">rental return</span></p>
+    <ul class="card-detail">
+      <li>Bloedel will be at the canoe drop-off area</li>
+      <li>Bring paddles &amp; lifejackets</li>
+      <li>Text Bloedel a photo of canoe + gear to help them find you</li>
+      <li>Deposit returned when all equipment back undamaged</li>
+    </ul>
+    <p class="card-address">Hovander Homestead Park · south side of Ferndale, WA</p>
+  </div>
+</div>
+
+<div class="event-row">
+  <div class="time-col">9:00pm</div>
+  <div class="line-col"><div class="dot dot-gray"></div><div class="connector" style="min-height:8px"></div></div>
+  <div class="card c-gray">
+    <p class="card-title">Depart for Seattle</p>
+    <ul class="card-detail"><li>Head south on I-5 S · ~1.5 hr drive</li></ul>
+  </div>
+</div>
+
+<hr class="section-rule">
+
+<!-- CONTACTS -->
+<div class="day-label" style="margin-top:1.25rem">Key Contacts</div>
+<div class="contacts">
+  <div class="contact-card">
+    <h3>Bloedel Boat Rentals</h3>
+    <p>
+      Damien Liu (Operations Manager)<br>
+      Cell: <a href="tel:6048393949">(604) 839-3949</a><br>
+      Office: <a href="tel:3603985801">(360) 398-5801</a><br>
+      <a href="https://www.bloedelboatrentals.com/">bloedelboatrentals.com</a>
+    </p>
+  </div>
+  <div class="contact-card">
+    <h3>Ski to Sea Race</h3>
+    <p>
+      Phone: <a href="tel:3607468861">(360) 746-8861</a><br>
+      <a href="mailto:info@skitosea.com">info@skitosea.com</a><br>
+      <a href="https://skitosea.com/canoe">skitosea.com/canoe</a>
+    </p>
+  </div>
+</div>
+
+<div class="reminder">
+  ⚠ Remember: Send your race-day phone number to Damien at Bloedel before the weekend!
+</div>
+
+
+
+</body></html>
